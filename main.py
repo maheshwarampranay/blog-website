@@ -3,7 +3,7 @@ import requests
 import smtplib
 
 my_email = "pranaymaheshwaram.cbit@gmail.com"
-password = "qasstmbfzxntmspj"
+password = "..."
 
 
 posts = requests.get("https://api.npoint.io/5c286a5758868f55d059").json()
